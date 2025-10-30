@@ -1,0 +1,19 @@
+
+### What I added and why (short)
+- **Badges**: quick visual signals — Build (GitHub Actions), License, Docker-ready, Author. They’re clickable and give credibility.
+- **Banner placeholder**: You can drop an image at `assets/banner.png` and uncomment the top block to display it.
+- **Polished sections**: Quick start, maintenance, security notes — keeps visitors oriented.
+
+---
+
+### Next steps you can do right now
+1. Save the file as `README.md` in your repo root (overwrite the current one).  
+2. (Optional) Add a banner image:
+   - Create `assets/` folder in repo root.
+   - Put a PNG or SVG named `banner.png` (1200×300 recommended).
+   - Uncomment the banner block at top of README.
+3. Commit and push:
+```bash
+git add README.md
+git commit -m "docs: polished README with badges and banner placeholder"
+git push origin master
